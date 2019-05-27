@@ -1,6 +1,6 @@
 ## Welcome to Chrysalis
 
-Chrysalis is a graphical configuration tool for [Kalediscope](https://github.com/keyboardio/Kaleidoscope) powered keyboards.
+Chrysalis is a graphical configuration tool for [Kaleidoscope](https://github.com/keyboardio/Kaleidoscope) powered keyboards.
 
 The primary purpose of the application is to allow one to configure their keyboard without having to compile or flash firmware, by storing the configuration on the keyboard itself, in EEPROM. There are no external tools required, just Chrysalis itself.
 
@@ -10,10 +10,9 @@ The primary purpose of the application is to allow one to configure their keyboa
 
 When you open Chrysalis, you will be presented with a menu to select your keyboard. Generally speaking your keyboard should be detected automatically, but in case you have multiple keyboards connected, you may need to select it from the drop-down list box. Your keyboard will be identified by its port or connection method. Each keyboard _should_ have a unique serial identifier. Once your keyboard is selected press the blue `Connect` button.
 
-### Inital Firmware flash
+### Initial Firmware flash
 
-You may be prompted to flash your firmware when first connecting to Chrysalis. If you
-
+You may be prompted to flash your firmware when first connecting to Chrysalis. Keep in mind that you will have the option of default or experimental firmware options. Follow the on-screen prompts in order to perform this first step operation and then if required, reconnect to the keyboard.
 
 ### Chrysalis Menu
 
