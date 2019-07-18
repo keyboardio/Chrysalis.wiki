@@ -6,4 +6,4 @@ Community
 
 -----------
 
-[Troubleshooting](../Troubleshooting)
+[Troubleshooting](Troubleshooting)
