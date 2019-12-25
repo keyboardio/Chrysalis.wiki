@@ -33,4 +33,4 @@ This output indicates that ModemManager is trying to grab the keyboard's device 
 
 If you're not able to see your keyboard when first opening Chrysalis consider the following.
 * Chrysalis doesn't work with Windows 8.1 out of the box.
-    * Regarding this, Algernon said, "it needs a separately installed USB serial driver. There are a few of those around, but I had no luck with either, sadly.
+    * Regarding this, [Algernon](https://github.com/algernon) said, "it needs a separately installed USB serial driver. There are a few of those around, but I had no luck with either, sadly.
