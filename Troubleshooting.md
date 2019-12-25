@@ -25,3 +25,12 @@ Oct 21 23:19:20 host ModemManager[1023]: <info>  Couldn't check support for devi
 ```
 
 This output indicates that ModemManager is trying to grab the keyboard's device node. To temporarily disable it run `sudo systemctl stop ModemManager` &mdash; ModemManager will return upon reboot. To disable it permanently, `sudo systemctl disable ModemManager`.
+
+## Keyboard not detected
+![What the screen looks like when the app cant find any keyboards](https://i.imgur.com/5yEqA6h.png)
+
+"No keyboards found!"
+
+If you're not able to see your keyboard when first opening Chrysalis consider the following.
+* Chrysalis doesn't work with Windows 8.1 out of the box.
+    * Regarding this, Algernon said, "it needs a separately installed USB serial driver. There are a few of those around, but I had no luck with either, sadly.
