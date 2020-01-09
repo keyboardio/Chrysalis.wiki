@@ -32,4 +32,4 @@ This output indicates that ModemManager is trying to grab the keyboard's device 
 "No keyboards found!"
 
 If you're not able to see your keyboard when first opening Chrysalis consider the following.
-* If you're using Windows 7 or 8.1, you'll need to [install a driver](https://github.com/keyboardio/Kaleidoscope/wiki/Installing-USB-Driver-on-Windows) first.
+* If you're using Windows 7, 8 or 8.1, you'll need to [install a driver](https://github.com/keyboardio/Kaleidoscope/wiki/Installing-USB-Driver-on-Windows) first.
