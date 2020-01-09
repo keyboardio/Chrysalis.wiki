@@ -32,5 +32,4 @@ This output indicates that ModemManager is trying to grab the keyboard's device 
 "No keyboards found!"
 
 If you're not able to see your keyboard when first opening Chrysalis consider the following.
-* Chrysalis doesn't work with Windows 8.1 out of the box.
-    * Regarding this, [Algernon](https://github.com/algernon) said, "it needs a separately installed USB serial driver. There are a few of those around, but I had no luck with either, sadly."
+* If you're using Windows 7 or 8.1, you'll need to [install a driver](https://github.com/keyboardio/Kaleidoscope/wiki/Installing-USB-Driver-on-Windows#verify-bootloader-driver-installation-or-determine-its-com-port) first.
