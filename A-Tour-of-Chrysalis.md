@@ -34,7 +34,7 @@ The My Keyboard part of Preferences deal with settings stored on your keyboard, 
 
 ### Developer Tools
 
-In most cases, you won't need to visit the developer tools sub-page. Verbose logs are enabled by default, and the developer console can be opened with `Control+Shift+I` (or `Command+Shift+I` on macOS).
+In most cases, you won't need to visit the developer tools sub-page. Verbose logs are enabled by default, and the developer console can also be opened with `Control+Shift+I` (or `Command+Option+I` on macOS).
 
 ![Screenshot from 2022-08-23 11-59-21](https://user-images.githubusercontent.com/17243/186130223-1fc7e26e-b0d0-4b6b-9ce4-dee46b74e79c.png)
 
