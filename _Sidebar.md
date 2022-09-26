@@ -5,5 +5,5 @@ Community
 - [Discord live chat](https://discord.gg/4az77sf)
 
 -----------
-
-[Troubleshooting](Troubleshooting)
+- [A Tour of Chrysalis](A-Tour-of-Chrysalis)
+- [Troubleshooting](Troubleshooting)
