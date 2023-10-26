@@ -87,6 +87,7 @@ Secondary actions lets you configure different behaviour for a single key depend
 On keyboards that have LEDs, you can edit at 16-color palette, and assign colors to each key. You can select a color from the palette, and use the selector below to configure which color should be used for the selected palette entry. When you select a key on the main keyboard and click a color in the palette, the key will be assigned the clicked palette entry.
 
 ![Screenshot from 2022-08-23 12-06-45](https://user-images.githubusercontent.com/17243/186131840-3da3060d-ef40-4e0e-8649-271ec42a6587.png)
+N.B. for these colours to be active, you need to be in LED mode 14. You can either select this in Preferences/My Keyboard/LEDs/Default led mode, or press the "led" key 14 times on the keyboard. 
 
 ### Layers & keymaps
 
